@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=684c6cef259ed302147e9e61d805cd3de6218c9f98b155de4d7bb25ca044ec82 -->
+<!-- phil-dev source-sha256=3f50e61d3bebebdca738b264099d18496ce812e38e928d9763ba9c51e1ef52c1 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,13 @@
 Tous les changements notables de `phil/search-console-bundle` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.1-alpha - 2026-12-22
+
+### Corrigé
+
+- Le dernier jour d'une période est juste autour d'un changement d'heure, quand l'horloge est dans un fuseau qui en a
+  un : l'écart était d'une heure.
 
 ## 0.1.0-alpha - 2026-12-18
 
@@ -42,4 +49,3 @@ Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://k
 
 - Accepte `phil/safe-http` 0.4, la version mineure qu'ouvre sa branche principale, en plus de la 0.3.
 - Exige `phil/safe-http` 0.5, la version mineure publiée le 2026-12-15, et aucune plus ancienne.
-
