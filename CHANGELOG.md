@@ -6,6 +6,17 @@ All notable changes to `phil/search-console-bundle` will be documented in this f
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.2-alpha - 2026-12-26
+
+### Security
+
+- Refuses `phil/reporting-bundle` before 0.4.5-alpha, its latest security release, when installed; earlier versions
+  are no longer accepted.
+
+### Changed
+
+- Accepts `phil/safe-http` 0.6, the minor version its main branch opens, as well as 0.5.1.
+
 ## 0.1.1-alpha - 2026-12-22
 
 ### Fixed
